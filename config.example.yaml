@@ -1,0 +1,27 @@
+# Telegram API Credentials
+# Get these from https://my.telegram.org/apps
+api_id: 123456
+api_hash: "your_api_hash_here"
+
+# SMS Provider (e.g., "sms-activate", "5sim", "smspool")
+sms_provider: "smspool"
+sms_api_key: "your_sms_provider_api_key_here"
+
+# Proxy Settings (optional)
+# Format: protocol://user:pass@ip:port or protocol://ip:port
+# Leave empty or set to null if not using a proxy currently, 
+# or use proxy_file: "proxies.txt" to load from a file.
+proxy: null
+proxy_file: "proxies.txt"
+
+# Bot Behavior
+# Delay between actions in seconds
+min_delay: 5
+max_delay: 30
+
+# Groups to join (comma separated or list)
+groups_to_join:
+  - "https://t.me/example_group"
+
+# Reaction settings
+react_probability: 0.5

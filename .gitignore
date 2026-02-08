@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+.idea/
+.vscode/
+*.log
+*.session
+*.session-journal
+accounts.db
+config.yaml
+proxies.txt

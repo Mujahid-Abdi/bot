@@ -1,0 +1,6 @@
+telethon
+aiohttp
+pyyaml
+aiosqlite
+pysocks
+async_timeout
